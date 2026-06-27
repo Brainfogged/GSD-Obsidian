@@ -11,14 +11,14 @@
             "id": "d1dc13049c5a9653",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "markdown",
               "state": {
-                "aFile": ".obsidian/workspace.json",
-                "bFile": ".obsidian/workspace.json",
-                "aRef": ""
+                "file": "GSD/Actions.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "diff",
-              "title": "Diff: workspace.json  (Working Tree)"
+              "icon": "lucide-file",
+              "title": "Actions"
             }
           }
         ]
@@ -196,20 +196,34 @@
   },
   "active": "d1dc13049c5a9653",
   "lastOpenFiles": [
-    "Actions.md",
+    "AI_Workflows/Agent_Handoff_Template.md",
+    "AI_Workflows/README.md",
+    "AI_Workflows/LLM Wiki.md",
+    "AI_Workflows/Gmail_Labeling.md",
+    "AI_Workflows/Email_Triage.md",
+    "AI_Workflows/Obsidian_Conventions.md",
+    "tool.md",
+    "AGENTS.md",
+    "GSD/Waiting.md",
+    "AI_Workflows",
+    "New Text Document.txt",
+    "LLM Wiki/Templates",
+    "LLM Wiki/Wiki",
+    "LLM Wiki/Raw",
+    "LLM Wiki",
+    "GSD",
+    "GSD/Projects/MagicMirror.md",
+    "GSD",
+    "GSD/Actions.md",
     "GSD-Obsidian/README.md",
     "GSD-Obsidian",
-    "Areas/Family.md",
+    "GSD/Areas/Family.md",
     "Untitled.base",
-    "Inbox.md",
-    "Waiting.md",
-    "Today.md",
-    "Projects/MagicMirror.md",
-    "Areas/Health.md",
-    "Areas/Household.md",
-    "Areas/Work.md",
-    "Projects",
-    "Welcome.md",
-    "Areas"
+    "GSD/Inbox.md",
+    "GSD/Today.md",
+    "GSD/Areas/Health.md",
+    "GSD/Areas/Household.md",
+    "GSD/Areas/Work.md",
+    "Welcome.md"
   ]
 }
