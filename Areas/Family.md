@@ -1,0 +1,154 @@
+# Family
+
+## Active
+
+- [ ] 
+
+## Notes
+
+- 2025-12-12: Hearing Impairment Teacher visit arranged for 2025-12-15; Karen confirmed no issue.
+- 2025-12-15: GEMS workshops shared: Autistic Burnout on 2026-02-04 and Barriers to School on 2026-03-25; Karen/Tom saw no immediate action.
+- 2025-12-17: High School Musical January prep: Sunday rehearsals on 2026-01-18 and 2026-02-15, Thursday rehearsal checks, Google Form due 2026-01-05, and costumes from January.
+- 2025-12-18: PSHE withdrawal letter/docs forwarded; Karen thought Izzy would prefer school to cover the material.
+- 2025-12-18: Berkshire Sensory Consortium autumn newsletter forwarded as FYI.
+- 2025-12-19: KAB attendance update reported Izzy at 90.0%; Karen wondered what was driving the attendance push.
+- 2026-06-08: Izzy had blood tests at Frimley Park Hospital; school attendance was notified and Tom collected her at 13:00.
+- 2026-06-09: Izzy took 1 x paracetamol at 13:00 at school for headache and IBS.
+- 2026-06-19: KAB mobile phone pilot applies to Years 7 and 8 only: Year 7 week commencing 2026-06-29, Year 8 week commencing 2026-07-06. Likely FYI unless relevant to Izzy.
+- 2026-06-22: Performing Arts New York trip proposed for 2027-07-05 to 2027-07-09. Approx cost £1,920-£1,950. Expression of interest already registered; online launch meeting noted for 2026-06-29 at 18:00.
+- 2026-06-25: Kings Academy Binfield Festival of Sport is Tuesday 2026-07-14. Students arrive in PE kit and may wear house colour T-shirt. No facepaint, glitter, football shirts, or inappropriate clothing. Weather decision by 07:30 that morning.
+- 2026-06-26: Kings Academy Binfield expects return to normal school arrangements on Monday 2026-06-29. Full academy uniform required; PE kits no longer permitted except primary phase on allocated PE days.
+- 2026-06-01: Izzy had headache, eye pain, and hayfever; asked about eye-drop active ingredients and pickup from bottom of hill.
+- 2026-06-03: Izzy reported stomach pain and asked about pickup after glee club.
+- 2026-06-05: Izzy reported stomach pain and feeling emotionally worn out; walked back after pickup was not possible.
+- 2026-06-22: Izzy has CAT4 assessments during week commencing 2026-06-22. Chromebook should be fully charged; school advises no preparation.
+- 2026-05-20: Izzy had a doctor appointment at Binfield Surgery; school was notified she would be collected at 10:15 and return afterwards.
+- 2026-05-21: Izzy had blood test results shared via Google Photos.
+- 2026-05-21: Izzy felt unwell: tired, dizzy, mild stomach pain, occasional head pain, hayfever, and hand/foot pain after PE; pickup requested.
+- 2026-05-22: Izzy reported hayfever and dizziness from heat; pickup requested.
+- 2026-05-19: Mrs Theobalds explained Izzy was placed at English grade 7 overall, with possible grade 8 expected; grade 9 language exam was creative writing only, while literature grade 6 reflected analysis skills. Izzy had missed lessons and should catch up on missed material.
+- 2026-04-28: Unifrog reminder for Izzy's in-person work experience placement at Meadowvale Primary School, 2026-05-05 to 2026-05-08; suggested confirming attendance and travel logistics.
+- 2026-04-30: Izzy reported stomach pain and asked for pickup from school.
+- 2026-05-11: Izzy asked for pickup, discussed bandages hurting, screen-time/digital hobby limits, birthday plans, and takeaway.
+- 2026-05-12: Kings Academy Binfield shared Year 10 foundational knowledge material for tests after half term; expected score 90% or above.
+- 2026-05-13: Izzy's phone screen stopped working; family discussed reboot/charging and fallback contact numbers.
+- 2026-05-15: Izzy's Google Classroom weekly summary included English Century work and foundational knowledge revision due around 2026-05-17 / 2026-06-01.
+- 2026-05-15: Izzy's Summer PPE report was shared; parents' evening bookings were due to open 2026-05-21 for parents' evening on 2026-06-04.
+- 2026-05-17: Izzy signed in to Galaxy A16 and enabled Android/Google Photos backup; Family Link also reported WhatsApp, Pinterest, TikTok and Match Factory installs plus Samsung account sign-in.
+- 2026-05-18: Izzy asked for pickup due to throbbing head; thread also identified Ms Jacques as History and Mr Akmal as Maths.
+- 2026-05-18: Mr Baldwin confirmed Izzy's Science report PPG below WAG was an input error; topic assessment was working at 6-6, PPE 5-5, predicted grade should be 6-6.
+- 2026-05-18: Mrs Theobalds suggested discussing English/History report concerns face to face at parents' evening.
+- 2026-05-14: Berkshire Music Trust confirmed Izzy's singing lessons move to Wednesdays at 13:00 from 2026-05-13; practise music/backing track are in the BMT parent page practise notebook.
+-
+- 2026-04-15 to 2026-04-24: Izzy had several exam-week pickup requests linked to exhaustion, calculator/PPE pressure, hearing-aid battery issues, and a papercut; pickup points included bottom of hill and main car park.
+- 2026-04-17: Hearing Support Service assessment noted Izzy's hearing aid gives good access to teacher voice; background noise remains challenging, and radio aid use gave full access in background-noise testing.
+- 2026-04-20 to 2026-04-21: Kings Academy Binfield Physics PPE tiering/admin error led to Higher paper resit arrangements and an attendance-alert/paper-availability issue; Mrs Theobalds said she would speak to Mr Baldwin and call back.
+- 2026-04-22: KAB Careers Fair ran with parent session and exhibitors from colleges, universities, apprenticeships, IT/AI, NHS, law, creative arts, and armed forces.
+- 2026-04-24: Berkshire Music Trust arranged a double singing lesson for Izzy at 09:10 because of exam timetable disruption.
+- 2026-04-11: KAB return-to-school support message shared advice for attendance/punctuality and a return questionnaire for anxiety or worries.
+- 2026-03-16 to 2026-03-26: Izzy had several pickup/support emails linked to exhaustion, throbbing head, stomach/cramps, hand/foot pain, and PE aggravating symptoms; one thread also mentioned worry after a vivid dream about Karen's illness worsening.
+- 2026-03-23 to 2026-03-25: Izzy's Unifrog in-person work placement moved through parent/guardian agreement and was confirmed as going ahead.
+- 2026-03-20 to 2026-03-27: KAB background items included Year 10 mock interviews on 2026-04-22, exam access arrangements, Testimony 360, SEND careers newsletter, end-of-term bulletin, non-uniform day / 12:20 finish, and lost property / confiscated jewellery collection.
+- 2026-03-09: Tom and Karen followed up with school / Hearing Support Service because Izzy had a positive March hearing-impairment teacher visit without prior notice and they had not had feedback for a while.
+- 2026-03-06: SEN Parents Meeting / IEP Spring Term review was being booked; Karen wanted follow-up on lack of autumn-review actions, especially Izzy not receiving the pass to use when overstimulated.
+- 2026-03-06: KAB letter regarding change to Edexcel was forwarded by Karen for awareness.
+- 2026-03-04 to 2026-03-05: Berkshire Music Trust missed-lesson thread covered 8 missed/not-given singing lessons and a request for credit/adjustment before Bimbi took over after Easter.
+- 2026-03-03: WCSA Oxbridge Parent Information Session was scheduled for 2026-03-16; Karen flagged it for Tom.
+- 2026-03-02: Year 10 PPE information letter was forwarded for Izzy.
+- 2026-02-26 to 2026-03-05: High School Musical admin included show/ticket logistics, consent/photo forms, non-uniform, drop-off/pick-up letters, and Izzy pickup timing around the show.
+- 2026-02-04 to 2026-03-05: Izzy had several short school pickup/logistics threads, including cafe/science homework with Freya, pickup from bottom of hill, and show-prep timing.
+- 2026-01-30: Young Carers / Great Hollands youth club information was forwarded with Bike Art Project and Great Hollands flyers.
+- 2026-01-12 to 2026-02-23: South Hill Park Wilde About Arts messages showed Izzy missed/withdrew from term because of illness, workload, and commitments, with hope to rejoin next term.
+- 2026-01-04 to 2026-02-12: BMT Spring Term and singing lesson messages included term dates, possible events, missed lessons, and teacher change context.
+
+- 2025-12-01: Karen updated KAB Young Carers Lead Miss Bonewell about Karen's severe relapse and Izzy needing regular safe check-ins / pressure monitoring because she masks and withdraws under stress.
+- 2025-12-02: KAB Personal Development curriculum survey covered PSHE/RSE/Citizenship/Careers, DARE habits, leadership/assemblies, enrichment, trips and clubs.
+- 2025-12-03 to 2025-12-04: SEN IEP/ILP Parents Meeting booking and Mrs Woodman review appointment arranged for 2025-12-10 at 14:30 by video.
+- 2025-12-04: Izzy's Year 10 Autumn report card was forwarded by Clare Theobalds.
+- 2025-12-04: BFC parent support sessions poster was forwarded by KAB for awareness.
+- 2025-12-08: Karen told school/NHS that Izzy had flu vaccination at Binfield Surgery on 2025-12-05 and did not need the school flu immunisation on 2025-12-10.
+- 2025-12-11: Izzy said she had spoken to school about the Meadowvale work placement and knew what to do after Tom asked her to progress it.
+- 2025-11-03: KAB online safety newsletter for secondary students was forwarded for awareness.
+- 2025-11-10: KAB school attendance update forwarded; useful background for later attendance/support threads.
+- 2025-11-11: KAB shared Youthline counselling information; community wait time reported as 3-4 weeks, with Bracknell sessions available for young people and adults.
+- 2025-11-13: Izzy had a stressful day and asked for pickup/support; thread mentions talking through solutions and whether she could still go to Eva's house.
+- 2025-11-14: KAB DofE sign-up letter was forwarded for Izzy.
+- 2025-11-17: Izzy discussed work experience options; she said she would handle it at home with help and clarified party timing after the half-day.
+- 2025-11-17: KAB forwarded an Empowering Calm workshop notice for parent/carer awareness.
+- 2025-11-20: KAB White Ribbon trust letter was forwarded for awareness.
+- 2025-11-26: KAB Winter Special Bulletin was forwarded for awareness.
+- 2025-11-27: Winter Showcase form was submitted for Tuesday 2025-12-09.
+- 2025-11-27: KAB sent IEP Review meeting booking invitation for an online parent meeting with the SENCo about Izzy's IEP.
+- 2025-10-01 and 2025-10-23: KAB Year 10 information evening details/presentation were forwarded for Izzy.
+- 2025-10-02: The Wayz / Young Carers flyers were forwarded by KAB, including Young Carers 2024-25 and 2025 Wayz Sessions PDFs.
+- 2025-10-02: KAB Author Visit - Luke Palmer letter was forwarded for awareness.
+- 2025-10-03: Karen told Berkshire Music Trust that Izzy was off sick and would miss her singing lesson.
+- 2025-10-09: Izzy said the evening school item was really important and discussed rehearsal timing / whether she needed to stay.
+- 2025-10-10: Young Carers Steering Group / poster was forwarded for awareness.
+- 2025-10-20: Berkshire Music Trust sent a discontinue confirmation for Isabel; later 2026 BMT messages show singing lessons continued/changed, so treat as historical context.
+- 2025-10-20: BYC/BYTC/BYSE and English Chamber Choir concert tickets/insurance were forwarded.
+- 2025-10-24: KAB Autumn Term 1 Bulletin was forwarded for awareness.
+- 2025-09-03: Izzy turned on Android and Google Photos backup, signed WhatsApp into her Google Account, and installed several apps including ClassCharts Students, Google One and Google Meet.
+- 2025-09-03: KAB Executive Principal letter was forwarded for awareness.
+- 2025-09-03 and 2025-09-11: Young Carers / Early Help Family Voice Forum and Bracknell Forest carer-support consultation items were forwarded for awareness.
+- 2025-09-10: Izzy felt unwell in heavy rain and asked for pickup from the main car park rather than walking home.
+- 2025-09-11: KAB / Mrs Gladstone forwarded Exit Passes information, useful context for later overstimulation/pass follow-up.
+- 2025-09-12: KAB Open Evening and Late Start letter was forwarded for 2025-09-25/26 arrangements.
+- 2025-09-15: KAB Subject ability classes message was forwarded for Izzy.
+- 2025-09-18: RSE letter and Personal Development overview were forwarded; Karen asked whether to withdraw Izzy from sex education.
+- 2025-09-23: Berkshire Music Trust flagged a few spaces left on the BYC tour to Germany.
+- 2025-09-24: Young Carers partnership with Study Higher was forwarded for awareness.
+- 2025-09-26: KAB forwarded a thank-you letter from the Educational Psychologist for Izzy.
+- 2025-09-26: KAB Trampolining Club flyer was forwarded; Karen guessed it was no longer relevant to Izzy.
+- 2025-09-30: KAB online safety newsletter for October 2025 was forwarded.
+- 2025-08-05 to 2025-08-13: Crunchyroll Mega/Fan subscription trial started and then changed/started via Prime Video; forwarded to Izzy/Tom.
+- 2025-08-12: Berkshire Music Trust autumn invoice/credit-note issue was corrected after Karen chased, but charge state still needed changing before payment.
+- 2025-08-16 and 2025-09-23: Berkshire Music Trust BYC tour to Germany reminders were forwarded.
+- 2025-08-31: August invoice for Izzy care/support was received; only two days charged because one Wednesday was only a few hours.
+- 2025-08-04: Guildford Spectrum ice-skating booking/tickets were received.
+- 2025-08-11 and 2025-08-19: Theatre Royal Windsor tickets and visit information for The Lightning Thief were received.
+- 2025-07-01/02: Young Carers support thread recorded that the youth worker had not made contact with Izzy; summer Young Carers clubs information was forwarded.
+- 2025-07-10: KAB Chromebook letter prompted Karen to ask whether Izzy was well supported device-wise going into GCSEs.
+- 2025-07-16: KAB Combined Science GCSE letter prompted discussion about reducing pressure on Izzy; Karen noted the next two years would be a real mental-health test.
+- 2025-07-18: KAB system change / Arbor information was forwarded; Karen disliked the change.
+- 2025-07-14: KAB updated tutor group staffing for September 2025; related tutor thread noted unclear communication from the new executive principal.
+- 2025-07-01 to 2025-07-11: KAB routine school admin included payment receipt, lunch accounts, CAPA Exhibition, Sports Day, blazers, Summer Binfield Bulletin, and BYTC Berkshire Choirs Festival details.
+- 2025-06-02 to 2025-06-16: Young Carers Carers Week, Family Fun Day, and support messages were forwarded; later support thread fed into the July note that no youth-worker contact had happened.
+- 2025-06-06, 2025-06-16, and 2025-06-25: Izzy had sickness absence emails for stomach bug/IBS flare.
+- 2025-06-16 to 2025-06-20: Hearing Impairment Teacher visit in school was flagged; school notifying parents in advance was noted as positive progress.
+- 2025-06-13 to 2025-06-24: KAB transition / executive-principal letters were forwarded, with Karen noting frustration at admin quality/subject headers.
+- 2025-06-02 to 2025-06-28: BMT opportunities/newsletter and Berkshire Choirs Festival / Reading Arts ticket details were forwarded.
+- 2025-06: KAB routine admin included National Thank a Teacher Day, payment receipts, CAPA Exhibition, Book Fair, Paris rehearsals, and school letters.
+- 2025-05-09 to 2025-05-21: Berkshire Sensory Consortium survey, Young Carers Carers Week/GoApe opportunities, and GEMS June/July workshops were forwarded.
+- 2025-05-09: KAB Second assessment window and report letter was forwarded.
+- 2025-05-19/30: Izzy Year 9 Thorpe Park trip letter was forwarded.
+- 2025-05-20 to 2025-05-22: Hadestown trip / Lyric Theatre details and Party On The Pitch booking/receipt were forwarded.
+- 2025-05-02 to 2025-05-21: BYTC administrator change, Berkshire Music Trust opportunities, and BMT lesson/news items were forwarded.
+- 2025-05-04: Izzy April 2025 care/support invoice was received.
+- 2025-05-29: Google Family Link reported AAWireless for Android Auto installed on Izzy device.
+- 2025-04-10/14: Young Carers support was set up with Mia; Izzy was looking forward to meeting her.
+- 2025-04-02 and 2025-04-29: Izzy sickness absence emails covered stomach bug flare and severe cold/headache symptoms.
+- 2025-04-04: Hadestown reward trip offer forwarded; Karen congratulated Izzy but noted only 30 places were available.
+- 2025-04-14: South Hill Park Wilde About Arts booking confirmation received.
+- 2025-04-29: BMT SIX The Musical Teen Edition auditions information forwarded to Izzy.
+- 2025-04-30: KAB April routine admin included C3 detentions and a virtual information event.
+- 2025-04-12: Family Link reported repeated Android Accessibility Suite installs on Izzy Chromebook.
+- 2025-03-02: Paris trip passport and GHIC photos sent to KAB for Izzy.
+- 2025-03-03/06/14: Young Carers Action Day and Oakwood Youth Challenge information was forwarded.
+- 2025-03-07 to 2025-03-31: KAB secondary key updates, Year 9 assessment timetables/window documents, non-uniform arrangements, and System Management letter were forwarded.
+- 2025-03-18: Science teacher concern follow-up was chased via Mr Beckingham / Mrs Theobalds.
+- 2025-03-13/14/26: BMT County Choir auditions, Summer Term Invoice 2025, and Gala Dinner Celebration information were forwarded.
+- 2025-03-04, 2025-03-15, and 2025-03-25: Trampolining finish-time and Summer 2025 Washindi TC dates/costs were received.
+- 2025-03-04 and 2025-03-31: Izzy pickup thread and sickness absence for stomach bug were recorded.
+- 2025-02-01: Izzy birthday/Puzzalogical escape-room reminders and team photo received; Grampy sent Izzy a GBP20 One4all gift card.
+- 2025-02: KAB school notes received for student multi-faith prayer room, online assessments, safer-internet materials, drum lessons, Romeo and Juliet trip on 2025-04-01, and secondary payment receipts.
+- 2025-02: Izzy had Covid/sickness absence; BYTC/Douai Abbey rehearsal/concert attendance updated with BMT, and KAB absence notified.
+- 2025-02: Young Carers Action Day save-the-date and weekly youth-club reminders received.
+- 2025-02: Family Link notices logged for Izzy app installs including Whering, Tiles Hop, Super Slime Simulator, and Google Sheets.
+- 2025-02: Disney+ subscription increase discussed with Karen; cancellation was considered because household usage seemed low.
+- 2025-01: KAB Year 9 options/access-arrangements/parents-evening thread active; options letters, SchoolCloud appointments, access-arrangements consent form, Year 9 report/French grade query, and weekly newsletters received.
+- 2025-01: KAB attendance and punctuality process letter received; Izzy sickness absence reported on 2025-01-08 after being sent home unwell.
+- 2025-01: Paris Trip 2025 admin included Disney audition consent, medical form, and related trip documents.
+- 2025-01: Young Carers Braccan Walk Youth Hub invite, AfC Sensory Family Fun Day save-the-date, Wilde About Arts, High Score Arcades, Puzzalogical escape-room booking, Spotlight on Careers, and Community Apprenticeship event notes received.
+- 2025-01: BYTC/Douai Abbey 2025-03-01 concert information and NAK fixture permission handled; KAB dance-uniform change and after-school-club cancellation notices received.
+- 2025-01: Family Link notice logged for Izzy installing Snake.io.
