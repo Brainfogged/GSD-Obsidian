@@ -2,31 +2,21 @@
 
 Use this for things you cannot act on until someone else responds or something happens.
 
-- [ ] Waiting for ...
-  - Asked: 2026-06-26
-  - Chase: 
-
 - [ ] Waiting for Moor Cottage / Lizzie to advise on Percy's glucose levels and insulin dose #waiting #pets #health
   - Asked: 2026-06-19
   - Source: Moor Cottage email, 2026-06-19
+  - Latest follow-up sent 2026-06-22 with Sunday and morning Libre2 graphs on 1.75 dose.
 
 - [ ] Waiting for Nikki / Bracknell Forest Council to hear back from Tim at Stannah about stairlift quote options #waiting #family #health
   - Asked: 2026-06-05
   - Source: Nikki Nesbitt / Bracknell Forest Council email, 2026-06-05
   - Context: Hospital Prevention Grant limit is GBP2,500; check powered swivel/footrest, VAT handling, and whether rental is an option.
-- [ ] Waiting for Community OT / stairlift assessment after BFC Early Intervention transfer #waiting #family #health #home
-  - Asked: 2026-04-23
-  - Source: Bracknell Forest Early Intervention and Prevention email, 2026-04-23
-  - Context: Assessment Suite case closed after equipment was put in place; stairlift assessment transferred to Community OT.
-- [ ] Waiting for BFC chair/equipment authorisation and EIP nurse pressure-care support #waiting #family #health #home
-  - Asked: 2026-03-27
-  - Source: Bracknell Forest DFG information email, 2026-03-27
-  - Context: Ambre said chair/equipment authorisation was pending and EIP nurse support for pressure care had been requested.
-- [ ] Waiting for Royal Berkshire Hospital to contact Karen after ENT referral was changed from Frimley to RBH #waiting #health #family
-  - Asked: 2026-01-15
-  - Source: Binfield Surgery message, 2026-01-15
-
-- [ ] Waiting/check outcome from Berkshire Music Trust on missed singing lesson credits #waiting #family #music #admin
-  - Asked: 2026-03-04
-  - Source: Berkshire Music Trust emails, 2026-03-04 to 2026-03-05
-
+- [ ] Waiting/check BACS settlement from AA home insurance claim SHAA02001077 #waiting #admin #money
+  - Asked: 2025-06-13
+  - Source: Sent Gmail thread "Claim Reference Number: SHAA02001077", 2025-06-11 to 2025-06-13.
+  - Context: AA agreed amended replacement value of GBP1,300 less GBP375 excess, total GBP990; BACS details were sent. Confirm payment landed.
+- [ ] Waiting/check outcome from Petplan claim 20246882 for Percy #waiting #pets #admin
+  - Asked: 2025-06-12
+  - Source: Sent Gmail thread "We need to know more about PERCY's claim 20246882", 2025-06-12.
+  - Context: Petplan requested purchase date, first illness signs, and prior veterinary history for haematochezia claim; response said Percy was acquired 2025-04-05, illness signs began 2025-05-02, and no prior history was available.
+- [ ] 

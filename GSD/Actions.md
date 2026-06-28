@@ -1,4 +1,4 @@
-﻿# Actions
+# Actions
 
 ## Household
 
@@ -24,7 +24,7 @@
   - Source: Izzy email thread, 2026-06-24
 - [ ] Review Izzy's Year 10 foundational knowledge / English revision items #family #school
   - Source: Google Classroom / Kings Academy Binfield, 2026-05-12 to 2026-05-15
-- [ ] 
+- [ ] Check in with Tony whether he was paid for the lighting work he did in 2017/2018
 ## Health
 
 
@@ -46,40 +46,11 @@
 
 ## Admin
 
-
-- [ ] Confirm Facebook login near Bracknell on 2025-12-04 was expected #admin #security
-  - Source: Gmail, Facebook security alert, 2025-12-04.
-- [ ] Confirm Lloyds payment of GBP32.32 on 2025-12-08 was expected #admin #money
-  - Source: Gmail, Lloyds payment confirmation, 2025-12-09.
-
-- [ ] Confirm January 2025 account sign-ins and account setups were expected #admin #security
-  - Check: GitHub sign-in/device verification, PayPal new-device login, Rockstar account/linking, ATG account verification, Medisave account activation, and ExpressChemist password reset/account activity.
-  - Source: Gmail, account/security emails, 2025-01.
-- [ ] Confirm January 2025 tax and banking admin is complete #admin #money
-  - Check: HMRC Self Assessment return/payment, Starling details review, HSBC statement/T&Cs, Santander fraud warning, Binance GBP-to-USDC notice, and South East Water update.
-  - Source: Gmail, finance/admin emails, 2025-01.
-- [ ] Confirm January 2025 family and household admin is complete #admin #family #home
-  - Check: KAB Year 9 options/access arrangements/parents evening, Izzy vaccination and dental follow-up, Squidge treatment estimate/excess, Bosch engineer visit 2373520079, AA policy cancellation, and Express Chemist/Sage orders.
-  - Source: Gmail, school/health/home emails, 2025-01.
-
-- [ ] Decide whether Disney+ should stay cancelled/active after the February 2025 price increase #admin #subscriptions
-  - Source: Gmail, Karen forwarded Disney+ subscription update and cancellation discussion, 2025-02-17 to 2025-02-18.
-- [ ] Confirm February 2025 recurring subscriptions were expected #admin #subscriptions
-  - Check: Google Play receipt, Nest Aware receipt, and Meta Horizon Move removal notice.
-  - Source: Gmail, subscription/account emails, 2025-02.
-- [ ] Review February 2025 finance notices only for required follow-up #admin #money
-  - Check: HSBC savings rate reduction, AO Finance interest-rate change, NatWest 0% balance-transfer reminder, Virgin Money/Santander transfer-rate notices, HMRC Annual Tax Summary, and PayPal APP fraud notice.
-  - Source: Gmail, finance emails, 2025-02.
-
-- [ ] Confirm March-April 2025 account/security changes were expected #admin #security
-  - Check: Amazon sign-in, TP-Link activation/login, Google child billing, Chromecast updates, Coinbase/eBay/Pinterest policy changes, Vodafone plan change, Google Timeline deletion notices, and BTA/Sky subscription changes.
-  - Source: Gmail, account/security/subscription emails, 2025-03 to 2025-04.
-- [ ] Confirm May-July 2025 account/security/payment alerts were expected #admin #security
-  - Check: Google passkey/sign-in, Keeper signup/login, HeyGen verification, M&S cyber incident notice, Lloyds/NatWest/Virgin Money/Google/Sony/Spotify/Screwfix/SKIDATA alerts, Google Pay new card, LandAirSea password reset, and HMRC PAYE-code change.
-  - Source: Gmail, account/security/payment emails, 2025-05 to 2025-07.
-- [ ] Confirm September-November 2025 security alerts were expected #admin #security
-  - Check: Linksys, Amazon, Spotify, TikTok, Google, Google Play, Vodafone, bp pulse, eBay, Facebook, Nord, Binance, ChatGPT, PayPal, Snapfish, and Have I Been Pwned alerts.
-  - Source: Gmail, security/account emails, 2025-09 to 2025-11.
+- [ ] Review Binance account and update ID verification or close
+- [ ] Review all insurance policies. Update policy numbers, budgets and policies as appropriate. 
+- [ ] Check MOT situation with car from Arval.
+- [ ] Cancel LandAirSea subscription if still active
+- [ ] Check "Have I Been Pwned" for breaches and update passwords as needed
 - [ ] Check whether Grampy's GBP100 Amazon gift card was applied/redeemed #admin #money
   - Source: Amazon gift card email, 2025-12-22
 - [ ] Review Legal & General pension beneficiaries #admin #money
